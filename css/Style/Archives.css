@@ -1,0 +1,476 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "lora", serif;
+}
+
+:root{
+    --main-color:#AE9768;
+    --padding-top:70px;
+    --padding-bottom:70px;
+}
+
+/* navbar */
+
+.navbar{
+    background-color: #5D5851;
+    position: fixed;
+    top: 0;
+    left: 0;
+    /* bottom: 0; */
+    right: 0;
+    z-index: 99999999999999999999999;
+    width: 100%;
+    
+    
+}
+
+.navbar .inner{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    margin: auto;
+    position: relative;
+    z-index: 999999999999999999999999999;
+}
+
+
+
+.navbar .left img{
+    width: 80%;
+}
+
+.navbar .right{
+    /* background-color: blueviolet; */
+    width: 40%;
+    padding-top: 20px;
+    position: relative;
+}
+
+.navbar .right ul{
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.navbar .right ul li{
+    list-style: none;
+}
+
+.navbar .right ul li a{
+    text-decoration: none;
+    color:#ffffff;
+    font-size: 17px;
+    font-weight: 400;
+    transition: 0.9s all;
+}
+
+.navbar .right ul li a:hover{
+    color: var(--main-color);
+}
+
+.navbar .right ul li .active{
+    color: var(--main-color);
+}
+
+.navbar .right ul li .active::before{
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 3px;
+    background-color: var(--main-color);
+    top: -20px;
+    left: 320px;
+}
+
+
+.dropdown-content{
+    display: flex;
+    flex-direction: column;
+    display: none;
+    position: absolute;
+    transition: 1s;
+    /* z-index: 1; */
+    top: 45px;
+    background-color: #423D36;
+    min-width: 170px;
+    /* transition: 5s all; */
+}
+
+.dropdown-content a{
+    padding: 15px;
+    transition: 20s  all;
+}
+
+.navbar .right .dropdown-content a:hover{
+    background-color: #AE9768;
+    color: #ffffff;
+}
+.dropdown:hover .dropdown-content{
+    display: flex;
+}
+
+
+
+/* head */
+
+.head{
+    padding-top: 150px;
+    padding-bottom: var(--padding-bottom);
+    background-color: #F7F7F7;
+}
+
+.head .content{
+    width: 70%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.head .content .left h1{
+    color: var(--main-color);
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.head .content .right ul{
+    display: flex;
+    margin-top: 10px;
+    list-style: none;
+    gap: 15px;
+}
+
+.head .content .right ul li{
+    font-size: 15px;
+    color: #666666;
+    font-weight: 400;
+    position: relative;
+}
+
+.head .content .right ul li a{
+    text-decoration: none;
+    color: var(--main-color);
+    font-size: 15px;
+    font-weight: 400;
+    
+}
+
+.head .content .right ul li::after {
+    content: '/';
+    position: absolute;
+    color: #969696;
+    left: px;
+}
+
+
+
+
+/* posts */
+
+.posts{
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+    width: 70%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+}
+
+.posts .left{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    width:80%;
+}
+
+.posts .left .card{
+    width: 100%;
+    border: 1px solid #eeeeee;
+}
+
+.posts .left .card .content{
+    padding: 20px 30px;
+}
+
+
+.posts img{
+    width: 100%;
+}
+
+
+.posts .left .card .content h4{
+    margin-bottom: 15px;
+}
+
+.posts .left .card .content h4 a{
+    font-size: 20px;
+    color: black;
+    font-weight: 400;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.posts .left .card .content h4 a:hover{
+    color: var(--main-color);
+}
+
+.posts .left .card .content span{
+    color: #aaaaaa;
+    font-size: 13px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.posts .left .card .content span a{
+    color: #aaaaaa;
+    font-size: 13px;
+    font-weight: 400;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.posts .left .card .content span a:hover{
+    color: var(--main-color);
+}
+
+.posts .left .card .content p{
+    font-size: 15px;
+    color: #686868;
+    font-weight: 400;
+    line-height: 1.8rem;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.posts .left .card .content a{
+    color: #686868;
+    font-size: 14px;
+    font-weight: 400;
+    text-decoration: none;
+    transition: 0.4s;
+    position: relative;
+}
+
+.posts .left .card .content a::after{
+    content: '→';
+    position: absolute;
+    top: 1px;
+    left: 110%;
+    transition: 0.4s all;
+    /* transform: translateX(5px); */
+}
+
+.posts .left .card .content a:hover::after{
+    transform: translateX(7px);
+}
+
+.posts .left .card .content a:hover{
+    color: var(--main-color);
+}
+
+.posts .left .card video{
+    width: 100%;
+    /* height: 58%; */
+    background-color: #F7F7F7;
+}
+
+.posts .left .card .title{
+    padding: 25px;
+    background-color: var(--main-color);
+    transition: 0.4s;
+}
+
+.posts .left .card .title:hover{
+    background-color: #333333;
+}
+
+.posts .left .card .title a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.posts .left .card .title a h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.posts .left .card .title a p{
+    font-size: 15px;
+    font-weight: 400;
+    position: relative;
+}
+
+.posts .right{
+    width: 30%;
+}
+
+.posts .right .top{
+    padding-bottom: 30px;
+    border-bottom: 1px solid #eeeeee ;
+}
+
+.posts .right .top input[type=text]{
+    padding: 10px 20px;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.posts .right .top input:focus{
+    /* background-color: #AE9768; */
+    outline: 1px solid var(--main-color);
+}
+
+.posts .right .bottom{
+    margin-top: 40px;
+}
+
+.posts .right .bottom .card:not(:last-child){
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+
+.posts .right .bottom .card h5{
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--main-color);
+    margin-bottom: 15px;
+}
+
+.posts .right .bottom .card ul{
+    list-style: circle;
+    position: relative;
+    left: 20px;
+}
+
+.posts .right .bottom .card ul li:not(:last-child){
+    margin-bottom: 20px;
+}
+
+.posts .right .bottom .card ul li{
+    font-size: 15px;
+    color: #686868;
+    font-weight: 400;
+}
+
+.posts .right .bottom .card ul li a{
+    text-decoration: none;
+    font-size: 15px;
+    color: #686868;
+    font-weight: 400;
+    transition: 0.4s;
+}
+
+.posts .right .bottom .card ul li a:hover{
+    color: var(--main-color);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* aboutus */
+
+.aboutus{
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+    background-color: #403D38;
+    position: relative;
+    z-index: 999999999;
+}
+
+.aboutus .cards{
+    width: 70%;
+    margin: auto;
+    display: flex;
+    gap: 25px;
+}
+
+.aboutus .cards .card{
+    width: 25%;
+}
+
+.aboutus .cards .card h5{
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.aboutus .cards .card p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #969696;
+    line-height: 1.7rem;
+    margin-bottom: 15px;
+}
+
+
+.aboutus .cards .card ul{
+    list-style: circle;
+    position: relative;
+    left: 20px;
+}
+
+
+.aboutus .cards .card ul li{
+    color: #969696;
+    font-size: 14px;
+    font-weight: 400;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+}
+
+.aboutus .cards .card ul li:not(:last-child){
+    border-bottom: 1px solid #4A4742;
+
+}
+
+.aboutus .cards .card ul li a{
+    text-decoration: none;
+    color: #969696;
+    transition: 0.4s all;
+
+}
+
+
+.aboutus .cards .card ul li a:hover{
+    color: #E0E0E0;
+}
+
+
+
+/* footer */
+
+.footer{
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+    background-color: #353330;
+}
+
+.footer .content{
+    text-align: center;
+}
+
+.footer .content img{
+    margin-bottom: 30px;
+}
+
+.footer .content p{
+    color: #777777;
+    font-size: 15px;
+    font-weight: 400;
+}

@@ -1,0 +1,186 @@
+@media screen and (min-width: 640px) and (max-width: 767px) {
+    .navbar .inner{
+        display: block;
+        text-align: center;
+    }
+
+    .navbar .left img{
+        width: 40%;
+    }
+
+    .navbar .right{
+        /* background-color: blue; */
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .navbar .right ul li .active::before{
+        display: none;
+    }
+
+    
+    .navbar{
+        display: block;
+        text-align: center;
+    }
+
+    .navbar .left img{
+        width: 10%;
+    }
+
+    .navbar .right{
+        /* background-color: blue; */
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .navbar .right ul li .active::before{
+        display: none;
+    }
+    
+    
+
+
+    .details .content{
+        width: 90%;
+        /* gap: 0; */
+    }
+
+    .details .content .left{
+        width: 100%;
+    }
+
+    .details .content .right{
+        width: 100%;
+    }
+
+    .Features .cards{
+        width: 90%;
+    }
+    .Features .cards .card{
+        width: calc(100% - 40px);
+    }
+
+    .team .cards{
+        width: 90%;
+    }
+
+    .team .cards .card{
+        width: 100%;
+    }
+
+    .aboutus .cards{
+        width: 90%;
+        flex-wrap: wrap;
+    }
+
+    .aboutus .cards .card{
+        width: 100%;
+    }
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 1023px){
+    .navbar{
+        display: block;
+        text-align: center;
+    }
+
+    .navbar .left img{
+        width: 10%;
+    }
+
+    .navbar .right{
+        /* background-color: blue; */
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .navbar .right ul li .active::before{
+        display: none;
+    }
+    
+    .details .content{
+        width: 90%;
+        /* gap: 0; */
+        flex-wrap: nowrap;
+    }
+
+    .details .content .left{
+        width: 50%;
+    }
+
+    .details .content .right{
+        width: 50%;
+    }
+
+    .details .content .left img{
+        margin-top: 50px;
+    }
+
+
+    .Features .cards{
+        width: 90%;
+        justify-content: space-between;
+    }
+    .Features .cards .card{
+        width: calc((100% / 2) - 40px);
+    }
+
+
+    .team .cards{
+        width: 90%;
+    }
+
+    .team .cards .card{
+        width: calc(50% - 20px);
+    }
+
+    
+    .aboutus .cards{
+        width: 90%;
+        flex-wrap: wrap;
+    }
+
+    .aboutus .cards .card{
+        width: calc(50% - 20px);
+    }
+}
+
+
+@media screen and (min-width: 1024px) and (max-width: 1279px){
+
+    .navbar .left img{
+        width: 50%;
+    }
+
+    .navbar .right{
+        /* background-color: blue; */
+        width: 50%;
+        /* margin-bottom: 20px; */
+    }
+
+    .navbar .right ul li .active::before{
+        display: none;
+    }
+
+
+    .Features .cards{
+        width: 90%;
+    }
+
+    .aboutus .cards{
+        width: 90%;
+        /* flex-wrap: wrap; */
+    }
+}
+
+
+@media screen and (min-width: 1280px) and (max-width: 1535px) {
+    .aboutus .cards{
+        width: 90%;
+        /* flex-wrap: wrap; */
+    }
+}
+
+@media screen and (min-width: 1536px) {  }
